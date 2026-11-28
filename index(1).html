@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff"><title>Elsharawy | تواصل معنا</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#f4f4f4;color:#111;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;display:grid;place-items:center;padding:22px}
+.card{width:min(100%,440px);background:#fff;border:1px solid #e5e5e5;border-radius:25px;padding:29px 23px 22px;box-shadow:0 16px 50px #00000010;text-align:center}
+.logo{width:72px;height:72px;border:2px solid #111;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-size:27px;font-weight:800}
+h1{margin:0;font-size:31px;letter-spacing:.5px}.welcome{color:#666;margin:8px 0 25px;font-size:15px}
+.label{text-align:right;font-size:13px;font-weight:800;color:#444;margin:19px 2px 8px}
+.btn{width:100%;min-height:58px;border:1.5px solid #111;border-radius:14px;padding:12px 15px;margin:8px 0;background:#fff;color:#111;text-decoration:none;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:right;font:700 16px system-ui;cursor:pointer}
+.btn.dark{background:#111;color:#fff}.btn small{display:block;font-size:11px;font-weight:500;opacity:.72;margin-top:3px}.arrow{font-size:20px}
+.copy{border:0;background:none;color:inherit;font:inherit;text-align:right;cursor:pointer;flex:1;padding:0}
+.hint{font-size:11px;line-height:1.8;color:#777;margin:17px 3px 0}#notice{font-size:12px;min-height:18px;margin-top:8px}.foot{margin-top:20px;color:#999;font-size:11px;letter-spacing:2px}
+</style></head><body><main class="card">
+<div class="logo">E</div><h1>Elsharawy</h1><p class="welcome">أهلاً بيكم في Elsharawy</p>
+<div class="label">تواصل معنا</div>
+<a class="btn dark" href="https://www.facebook.com/share/1FGETkufA2/" target="_blank" rel="noopener"><span>صفحتنا على فيسبوك<small>تابعنا وشوف آخر التحديثات</small></span><span class="arrow">←</span></a>
+<a class="btn" href="https://wa.me/201007551668" target="_blank" rel="noopener"><span>تواصل عبر واتساب<small>ابدأ محادثة مباشرة</small></span><span class="arrow">←</span></a>
+<div class="label">طرق الدفع</div>
+<div class="btn"><button class="copy" onclick="copyNum('تم نسخ رقم إنستا باي')">إنستا باي<small>01007551668 — اضغط لنسخ الرقم</small></button><span class="arrow">⧉</span></div>
+<div class="btn"><button class="copy" onclick="copyNum('تم نسخ رقم فودافون كاش')">فودافون كاش<small>01007551668 — اضغط لنسخ الرقم</small></button><span class="arrow">⧉</span></div>
+<p class="hint">بعد نسخ رقم الدفع، افتح تطبيق الدفع وأكمل التحويل بنفسك. تأكد من اسم المستلم قبل تأكيد أي عملية.</p>
+<div id="notice" aria-live="polite"></div><div class="foot">ELSHARAWY</div>
+</main><script>
+async function copyNum(msg){const n='01007551668',el=document.getElementById('notice');try{await navigator.clipboard.writeText(n);el.textContent=msg}catch(e){el.textContent='رقم الدفع: '+n}}
+</script></body></html>
